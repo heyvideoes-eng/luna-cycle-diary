@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/luna-cycle-diary/sw.js', { scope: '/luna-cycle-diary/' })})}
