@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+  --font-body: "Quicksand", ui-rounded, system-ui, sans-serif;
+  --font-pixel: "VT323", monospace;
+
+  --color-babypink: #ffc2e2;
+  --color-lilac: #c9a7eb;
+  --color-babyblue: #a7d8eb;
+  --color-mint: #b8f2e6;
+  --color-chrome-light: #f5f5ff;
+  --color-chrome: #e8e8e8;
+  --color-chrome-dark: #c0c0c0;
+  --color-hotpink: #ff6ec7;
+  --color-lime: #ccff00;
+  --color-cyberpurple: #b967ff;
+  --color-ink: #3a2e55;
+  --color-nightbg: #14102b;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  background: radial-gradient(circle at 20% 0%, #ffe3f3 0%, transparent 55%),
+    radial-gradient(circle at 85% 15%, #dcebff 0%, transparent 50%),
+    linear-gradient(180deg, #fff0f8 0%, #f1e9ff 45%, #e8f6ff 100%);
+  background-attachment: fixed;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+.dark body {
+  background: radial-gradient(circle at 20% 0%, #2a1f4d 0%, transparent 55%),
+    radial-gradient(circle at 85% 15%, #1c2a4d 0%, transparent 50%),
+    linear-gradient(180deg, #14102b 0%, #1a1433 45%, #0f1a2e 100%);
+  color: #f1e9ff;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
